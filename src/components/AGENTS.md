@@ -16,9 +16,9 @@ See root `AGENTS.md` for naming, 150-line limit, and i18n.
 Reuse tokens from `@components/layout/global-styles`. Do not copy page padding / background class strings.
 
 ```tsx
-import { APP_PAGE_STACK_CLASS } from "@components/layout/global-styles";
+import { APP_PAGE_STACK_CLASS } from '@components/layout/global-styles';
 
-<main className={APP_PAGE_STACK_CLASS}>…</main>
+<main className={APP_PAGE_STACK_CLASS}>…</main>;
 ```
 
 - `APP_PAGE_PADDING_CLASS` — public page top/bottom padding (nav + bottom nav).
